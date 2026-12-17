@@ -1,0 +1,14 @@
+{
+  "product_id": "prod-halden-trail-1f9736e1",
+  "version": "v1",
+  "language": "python",
+  "rationale": "Event-driven workflow engine implementing JSON-RPC stdio protocol. Handles refund policy validation, hardware purchase approval escalations via teamchat, equipment loan overdue audits, and strictly enforces idempotency keys for all mutating external tool invocations.",
+  "build_command": null,
+  "run_command": [
+    "/usr/bin/python3",
+    "-m",
+    "src.main"
+  ],
+  "protocol": "stdio_jsonrpc_v1",
+  "test_language": "python"
+}
